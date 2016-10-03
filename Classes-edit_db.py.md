@@ -1,6 +1,6 @@
 class studio()  
 class context()  
-class project()
+class project() 
 class asset()
 class task()
 class log()
